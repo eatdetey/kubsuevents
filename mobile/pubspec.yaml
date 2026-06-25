@@ -1,0 +1,36 @@
+name: kubgu_app
+description: Мобильное приложение научно-новостного ресурса КубГУ.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  provider: ^6.1.2
+  go_router: ^14.6.0
+  flutter_secure_storage: ^9.2.2
+  hive_flutter: ^1.1.0
+  cached_network_image: ^3.4.1
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  intl: ^0.20.2
+  shimmer: ^3.0.0
+  url_launcher: ^6.3.1
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.0
+  firebase_core: ^3.6.0
+  firebase_messaging: ^15.1.3
+  connectivity_plus: ^6.1.0
+  screen_brightness: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
